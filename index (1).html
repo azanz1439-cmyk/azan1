@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>SMASH'd — Burgers Worth the Mess</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="nav" id="navbar">
+    <a href="#hero" class="nav__logo">SMASH'D</a>
+    <button class="nav__toggle" id="navToggle" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav__links" id="navLinks">
+      <li><a href="#about">About</a></li>
+      <li><a href="#menu">Menu</a></li>
+      <li><a href="#specials">Specials</a></li>
+      <li><a href="#contact">Contact</a></li>
+      <li><a href="#contact" class="nav__cta">Order Now</a></li>
+    </ul>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <div class="hero__content">
+      <p class="hero__eyebrow">Est. 2019 &middot; Rawalpindi, PK</p>
+      <h1 class="hero__title">Burgers<br><em>Worth the</em><br>Mess.</h1>
+      <p class="hero__sub">Smash-style patties, hand-cut fries &amp; sauces made from scratch. No shortcuts. No apologies.</p>
+      <div class="hero__btns">
+        <a href="#menu" class="btn btn--primary">See the Menu</a>
+        <a href="#specials" class="btn btn--ghost">Today's Deals</a>
+      </div>
+    </div>
+    <div class="hero__deco">🍔</div>
+    <div class="hero__badge">
+      <span>100%</span>
+      <span>Fresh</span>
+      <span>Daily</span>
+    </div>
+  </section>
+
+  <!-- TICKER -->
+  <div class="ticker">
+    <div class="ticker__track">
+      <span>SMASH'D BURGERS</span><span>&middot;</span>
+      <span>FRESH DAILY</span><span>&middot;</span>
+      <span>HAND-CUT FRIES</span><span>&middot;</span>
+      <span>SECRET SAUCE</span><span>&middot;</span>
+      <span>SMASH'D BURGERS</span><span>&middot;</span>
+      <span>FRESH DAILY</span><span>&middot;</span>
+      <span>HAND-CUT FRIES</span><span>&middot;</span>
+      <span>SECRET SAUCE</span><span>&middot;</span>
+      <span>SMASH'D BURGERS</span><span>&middot;</span>
+      <span>FRESH DAILY</span><span>&middot;</span>
+      <span>HAND-CUT FRIES</span><span>&middot;</span>
+      <span>SECRET SAUCE</span><span>&middot;</span>
+    </div>
+  </div>
+
+  <!-- ABOUT -->
+  <section class="about" id="about">
+    <div class="container">
+      <div class="about__grid">
+        <div class="about__text reveal">
+          <span class="section-label">Our Story</span>
+          <h2>We smash,<br>you devour.</h2>
+          <p>Born from a tiny food cart in 2019, SMASH'D grew out of one obsession: the perfect smash burger. Thin, lacy-edged patties pressed hard on a screaming-hot griddle. That crunch. That crust. That flavour.</p>
+          <p>Today we serve hundreds of burgers a day — still made the same way. By hand. With fire. With love.</p>
+          <ul class="about__stats">
+            <li><strong>50K+</strong><span>Burgers served</span></li>
+            <li><strong>12</strong><span>Signature recipes</span></li>
+            <li><strong>4.9&#9733;</strong><span>Customer rating</span></li>
+          </ul>
+        </div>
+        <div class="about__img reveal">
+          <div class="about__img-inner">
+            <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=600&q=80" alt="Smash burger close-up" loading="lazy"/>
+            <div class="about__tag">Since 2019</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MENU -->
+  <section class="menu" id="menu">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-label">What We Serve</span>
+        <h2>The Menu</h2>
+      </div>
+      <div class="menu__tabs reveal">
+        <button class="tab active" data-filter="all">All</button>
+        <button class="tab" data-filter="burgers">Burgers</button>
+        <button class="tab" data-filter="sides">Sides</button>
+        <button class="tab" data-filter="drinks">Drinks</button>
+      </div>
+      <div class="menu__grid" id="menuGrid">
+
+        <div class="menu-card reveal" data-category="burgers">
+          <div class="menu-card__img">🍔</div>
+          <div class="menu-card__body">
+            <div class="menu-card__top">
+              <h3>The Classic Smash</h3>
+              <span class="price">Rs. 650</span>
+            </div>
+            <p>Double smash patty, American cheese, pickles, diced onions, secret sauce.</p>
+            <span class="tag">Bestseller</span>
+          </div>
+        </div>
+
+        <div class="menu-card reveal" data-category="burgers">
+          <div class="menu-card__img">🌶️</div>
+          <div class="menu-card__body">
+            <div class="menu-card__top">
+              <h3>Inferno Stack</h3>
+              <span class="price">Rs. 850</span>
+            </div>
+            <p>Triple patty, ghost pepper cheese, jalapeños, sriracha mayo. Not for the faint-hearted.</p>
+            <span class="tag tag--hot">🔥 Spicy</span>
+          </div>
+        </div>
+
+        <div class="menu-card reveal" data-category="burgers">
+          <div class="menu-card__img">🧀</div>
+          <div class="menu-card__body">
+            <div class="menu-card__top">
+              <h3>Cheesy Meltdown</h3>
+              <span class="price">Rs. 750</span>
+            </div>
+            <p>Double patty smothered in three-cheese blend, caramelised onions, truffle aioli.</p>
+            <span class="tag">Fan Favourite</span>
+          </div>
+        </div>
+
+        <div class="menu-card reveal" data-category="burgers">
+          <div class="menu-card__img">🥬</div>
+          <div class="menu-card__body">
+            <div class="menu-card__top">
+              <h3>Garden Smash</h3>
+              <span class="price">Rs. 600</span>
+            </div>
+            <p>Plant-based patty, vegan cheddar, avocado, crispy lettuce, tomato jam.</p>
+            <span class="tag tag--green">Veggie</span>
+          </div>
+        </div>
+
+        <div class="menu-card reveal" data-category="burgers">
+          <div class="menu-card__img">🥓</div>
+          <div class="menu-card__body">
+            <div class="menu-card__top">
+              <h3>Smoke &amp; Bacon</h3>
+              <span class="price">Rs. 900</span>
+            </div>
+            <p>Double patty, crispy beef bacon, smoked gouda, BBQ sauce, onion rings.</p>
+            <span class="tag">New</span>
+          </div>
+        </div>
+
+        <div class="menu-card reveal" data-category="burgers">
+          <div class="menu-card__img">🍳</div>
+          <div class="menu-card__body">
+            <div class="menu-card__top">
+              <h3>Sunrise Smash</h3>
+              <span class="price">Rs. 800</span>
+            </div>
+            <p>Single patty, fried egg, hashbrown, cheddar, breakfast sauce. All-day breakfast vibes.</p>
+            <span class="tag">All Day</span>
+          </div>
+        </div>
+
+        <div class="menu-card reveal" data-category="sides">
+          <div class="menu-card__img">🍟</div>
+          <div class="menu-card__body">
+            <div class="menu-card__top">
+              <h3>Hand-Cut Fries</h3>
+              <span class="price">Rs. 250</span>
+            </div>
+            <p>Double-fried, seasoned with smoked paprika salt. Crispy outside, fluffy inside.</p>
+          </div>
+        </div>
+
+        <div class="menu-card reveal" data-category="sides">
+          <div class="menu-card__img">🧅</div>
+          <div class="menu-card__body">
+            <div class="menu-card__top">
+              <h3>Onion Rings</h3>
+              <span class="price">Rs. 280</span>
+            </div>
+            <p>Beer-battered thick rings, golden and crunchy. Served with chipotle dip.</p>
+          </div>
+        </div>
+
+        <div class="menu-card reveal" data-category="sides">
+          <div class="menu-card__img">🌽</div>
+          <div class="menu-card__body">
+            <div class="menu-card__top">
+              <h3>Loaded Fries</h3>
+              <span class="price">Rs. 380</span>
+            </div>
+            <p>Fries topped with cheese sauce, pickled jalapeños, crispy onions, and house sauce.</p>
+            <span class="tag">Must Try</span>
+          </div>
+        </div>
+
+        <div class="menu-card reveal" data-category="drinks">
+          <div class="menu-card__img">🥤</div>
+          <div class="menu-card__body">
+            <div class="menu-card__top">
+              <h3>Classic Shake</h3>
+              <span class="price">Rs. 350</span>
+            </div>
+            <p>Thick hand-spun milkshakes. Vanilla, Chocolate, Strawberry or Oreo.</p>
+          </div>
+        </div>
+
+        <div class="menu-card reveal" data-category="drinks">
+          <div class="menu-card__img">🧃</div>
+          <div class="menu-card__body">
+            <div class="menu-card__top">
+              <h3>Fresh Lemonade</h3>
+              <span class="price">Rs. 200</span>
+            </div>
+            <p>Squeezed to order. Original, Mint, or Berry. Sweetness on your terms.</p>
+          </div>
+        </div>
+
+        <div class="menu-card reveal" data-category="drinks">
+          <div class="menu-card__img">☕</div>
+          <div class="menu-card__body">
+            <div class="menu-card__top">
+              <h3>Cold Brew</h3>
+              <span class="price">Rs. 280</span>
+            </div>
+            <p>Slow-steeped 16 hours. Smooth, strong, served over ice with your choice of milk.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- SPECIALS -->
+  <section class="specials" id="specials">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-label">Limited Offers</span>
+        <h2>Today's Specials</h2>
+      </div>
+      <div class="specials__grid">
+        <div class="special-card reveal">
+          <div class="special-card__label">Combo Deal</div>
+          <h3>Classic Smash + Fries + Drink</h3>
+          <div class="special-card__price">
+            <s>Rs. 1,100</s>
+            <strong>Rs. 850</strong>
+          </div>
+          <p>Our most loved combo. Classic smash burger, hand-cut fries and any regular drink.</p>
+          <a href="#contact" class="btn btn--primary">Order Now</a>
+        </div>
+        <div class="special-card special-card--dark reveal">
+          <div class="special-card__label">Happy Hours &middot; 3&ndash;6 PM</div>
+          <h3>Buy 2 Burgers Get Fries Free</h3>
+          <div class="special-card__price"><strong>Every Day</strong></div>
+          <p>Any two burgers from our menu, and we throw in a full portion of hand-cut fries — on the house.</p>
+          <a href="#contact" class="btn btn--ghost">Claim Offer</a>
+        </div>
+        <div class="special-card reveal">
+          <div class="special-card__label">Weekend Only</div>
+          <h3>Family Feast Box</h3>
+          <div class="special-card__price">
+            <s>Rs. 4,500</s>
+            <strong>Rs. 3,200</strong>
+          </div>
+          <p>4 Classic Smash burgers, 2 Loaded Fries, 4 drinks. Perfect for the whole crew.</p>
+          <a href="#contact" class="btn btn--primary">Order Now</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- REVIEWS -->
+  <section class="reviews">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-label">Real People, Real Opinions</span>
+        <h2>What They're Saying</h2>
+      </div>
+      <div class="reviews__grid">
+        <div class="review-card reveal">
+          <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <p>"Honestly the best burger in Rawalpindi. The smash crust is unreal. I've been coming every week for a year."</p>
+          <div class="review-card__author">— Ahmed R.</div>
+        </div>
+        <div class="review-card reveal">
+          <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <p>"The Inferno Stack nearly killed me. I ordered it again the next day. That's how good it is."</p>
+          <div class="review-card__author">— Sara K.</div>
+        </div>
+        <div class="review-card reveal">
+          <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <p>"Loaded fries and a cold shake — that's my weekend sorted. Nothing comes close."</p>
+          <div class="review-card__author">— Usman T.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact" id="contact">
+    <div class="container">
+      <div class="contact__grid">
+        <div class="contact__info reveal">
+          <span class="section-label">Find Us</span>
+          <h2>Come Get Smash'd</h2>
+          <ul class="contact__details">
+            <li>
+              <span class="icon">📍</span>
+              <div><strong>Address</strong><br>Shop 14, Food Street, Saddar, Rawalpindi</div>
+            </li>
+            <li>
+              <span class="icon">🕐</span>
+              <div><strong>Hours</strong><br>Mon–Thu: 12pm – 11pm<br>Fri–Sun: 12pm – 1am</div>
+            </li>
+            <li>
+              <span class="icon">📞</span>
+              <div><strong>Phone</strong><br>+92 300 1234567</div>
+            </li>
+            <li>
+              <span class="icon">✉️</span>
+              <div><strong>Email</strong><br>hello@smashdburgers.pk</div>
+            </li>
+          </ul>
+          <div class="contact__social">
+            <a href="#">📸 Instagram</a>
+            <a href="#">👍 Facebook</a>
+            <a href="#">💬 WhatsApp</a>
+          </div>
+        </div>
+        <div class="contact__form reveal">
+          <h3>Send us a message</h3>
+          <form id="contactForm">
+            <div class="form-group">
+              <label for="fname">Your Name</label>
+              <input type="text" id="fname" placeholder="e.g. Ahmad Khan" required />
+            </div>
+            <div class="form-group">
+              <label for="femail">Email</label>
+              <input type="email" id="femail" placeholder="you@example.com" required />
+            </div>
+            <div class="form-group">
+              <label for="fphone">Phone (optional)</label>
+              <input type="tel" id="fphone" placeholder="+92 300 0000000" />
+            </div>
+            <div class="form-group">
+              <label for="fmsg">Message</label>
+              <textarea id="fmsg" rows="4" placeholder="Ask about catering, bulk orders, or just say hi!" required></textarea>
+            </div>
+            <button type="submit" class="btn btn--primary btn--full">Send Message 🍔</button>
+            <p class="form-success" id="formSuccess">Thanks! We'll get back to you shortly.</p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__top">
+        <div class="footer__brand">
+          <span class="nav__logo">SMASH'D</span>
+          <p>Burgers worth the mess.<br>Rawalpindi's finest smash burger joint.</p>
+        </div>
+        <div class="footer__links">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#about">About</a></li>
+            <li><a href="#menu">Menu</a></li>
+            <li><a href="#specials">Specials</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer__links">
+          <h4>Contact</h4>
+          <ul>
+            <li>Saddar, Rawalpindi</li>
+            <li>+92 300 1234567</li>
+            <li>hello@smashdburgers.pk</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>&copy; 2025 SMASH'D Burgers. All rights reserved.</p>
+        <p>Made with 🍔 in Rawalpindi</p>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-top" id="backTop" aria-label="Back to top">&#8593;</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
